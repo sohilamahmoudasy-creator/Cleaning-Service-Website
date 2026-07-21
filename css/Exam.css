@@ -1,0 +1,781 @@
+
+
+body{
+      font-family: "Roboto", sans-serif;
+}
+:root{
+    --main-color:#36B864;
+    --border-color:#83A790;
+    --rate-color:#FF9800;
+    --adv-color:#F5F4F4;
+    --op-color:#36B864;
+    --footer-color:#111D15;
+}
+/* START NAV */
+.navbar{
+    background-color: white;
+}
+.navbar .navbar-nav .nav-item .nav-link.active{
+    color: var(--main-color);
+}
+.navbar .navbar-nav .nav-link:not(.active){
+    color: black;
+}
+.navbar .navbar-nav .nav-link:not(.active):hover{
+    color: var(--main-color);
+}
+.navbar .navbar-toggler{
+    color: var(--main-color);
+    font-size: 25px;
+    border-color: white;
+}
+.navbar .navbar-toggler:focus{
+    box-shadow: none;
+}
+.navbar .navbar-toggler[aria-expanded="true"]{
+    border-color:var(--main-color);
+}
+/* END NAV */
+/* START HERO */
+    .hero .button .btn{
+        background-color: transparent;
+        color: black;
+        border: 1px solid black;
+        text-decoration: none;
+        transition: .3s;
+    }
+    .hero .button .btn:hover{
+       background-color: var(--main-color);
+        color: white;
+        cursor: pointer;
+        border: 1px solid var(--main-color);
+    }
+/* END HERO */
+/* START SERV-CAEDS */
+.serv-card .btn{
+    background-color: transparent;
+      color: black;
+        border: 1px solid black;
+        text-decoration: none;
+        transition: .3s;
+}
+.serv-card .btn:hover{
+    background-color: var(--main-color);
+        color: white;
+        cursor: pointer;
+        border:  1px solid var(--main-color);
+}
+
+/* END SERV-CAEDS */
+/* START TEAM */
+.team .rate svg{
+ color: var(--rate-color);
+}
+/* END TEAM */
+/* START ABOUT SECTION  */
+ .about-img .img{
+    position: relative;
+    width: 60%;
+    max-width: 520px; 
+    min-height: 200px;
+
+}
+.about-img .img > img:first-child{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.about-img .small{
+    width: 55%; 
+    max-width: 220px;
+    top: 55%;
+    left: 60%;
+}
+.about .button .btn{
+    background-color: transparent;
+    border: 1px solid black;
+    transition: .3s;
+}
+.about .button .btn:hover{
+    background-color: var(--main-color);
+    color: white;
+    border: 1px solid var(--main-color);
+}
+/* END ABOUT SECTION  */
+/* START PRICES SECTION */
+.prices .content .time{
+    width: fit-content;
+    margin: 10px auto;
+    padding: 5px 8px;
+}
+.prices .content .time span:not(.active){
+    padding: 0 20px;
+    margin: 0 3px;
+    background-color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+.prices .content .time span:not(.active):hover{
+    background-color: var(--main-color);
+    color: white;
+}
+.prices span.active{
+    background-color: var(--main-color);
+    color: white;
+    padding: 0 20px;
+    margin: 0 3px;
+    cursor: pointer;
+}
+.prices .container span{
+    background-color: var(--main-color);
+    padding: 1rem 2rem;
+    cursor: pointer;
+    transition: .3s;
+    color: white;
+}
+
+.prices .container ul li{
+    line-height: 40px;
+}
+.prices .container button{
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+    font-weight: bold;
+    padding: .5rem 1rem;
+    transition: .3s;
+    border-radius: 7px;
+}
+.prices .container button:hover{
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+}
+/* END PRICES SECTION */
+/* START FEEDBACK SECTION */
+.feedback .icons{
+    color: var(--rate-color);
+}
+.feedback .arrow{
+    color:var(--main-color);
+    font-size:22px;
+
+    width:30px;
+    height:30px;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    border:1px solid var(--main-color);
+    border-radius:10px;
+    transition:.3s;
+}
+.feedback .arrow:hover{
+    background-color:var(--main-color);
+    color:white;
+}
+.feedback .arrow + .arrow{
+    margin-left:5px;
+}
+.feedback .card{
+      box-shadow: 10px -10px 0px var(--main-color);
+}
+.feedback .card .image{
+    position: absolute;
+    top: 30px;
+    right:80px;
+    width: clamp(40px,6vw,70px);
+}
+/* END FEEDBACK SECTION */
+/* START BLOG SECTION  */
+.blog .button{
+    background-color: var(--main-color);
+    padding: .5rem 5rem;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+    cursor:pointer;
+}
+.blog .button:hover{
+    color: var(--main-color);
+    background-color: white;
+    border: 1px solid var(--main-color);
+}
+.blog .img-box img{
+    width: 100%;
+    transition: .5s;
+}
+.blog .img-box::after{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: .5s;
+    opacity: 0;
+    background-color: #36b86470;
+    transition: .5s;
+}
+.blog .img-box:hover::after{
+    opacity: 1;
+}
+/* END BLOG SECTION  */
+/* <!-- START CONTACT SECTION --> */
+.contact .find-us .call-us{
+    background-color: var(--adv-color);
+    height: 70px;
+}
+.contact .find-us .call-us .icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--main-color);
+}
+    .contact .find-us .call-us svg{
+    color: white;
+    font-size: 20px;
+}
+.contact .info input,
+.contact .info textarea{
+    border: 1px solid #e4e0e0;
+    border-radius: 10px;
+}
+.contact .info input:focus,
+.contact .info textarea:focus{
+    box-shadow: 3px 3px 5px rgb(159, 158, 158) ;
+    outline: none;
+}
+.contact .info .button{
+    background-color: var(--main-color);
+    color: white;
+    width: fit-content;
+    padding: .5rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* <!-- END CONTACT SECTION --> */
+/* START FOOTER */
+footer{
+    background-color: var(--footer-color);
+    color: white;
+}
+footer ul li{
+    line-height: 50px;
+    cursor: pointer;
+    font-weight: 200;
+}
+footer .four input{
+    background-color: transparent;
+    border: 1px solid grey;
+    width: 100%;
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}
+footer hr{
+    border: 2px solid #ffffff;
+}
+footer .four .button{
+    background-color: var(--main-color);
+    color: white;
+    padding: .5rem 1.5rem;
+    width: fit-content;
+    border-radius: 10px;
+    cursor: pointer;
+}
+/* END FOOTER */
+/* ================================================================= */
+
+/* ===========================
+   GLOBAL ANIMATIONS
+=========================== */
+
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    transition:
+        color .3s ease,
+        background-color .3s ease,
+        border-color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    transition:.4s;
+}
+
+.navbar .nav-link{
+    position:relative;
+    overflow:hidden;
+}
+
+.navbar .nav-link::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:4px;
+    width:0;
+    height:2px;
+    background:var(--main-color);
+    transform:translateX(-50%);
+    transition:.35s;
+}
+
+.navbar .navbar-brand{
+    transition:.4s;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero .content,
+.hero .text,
+.hero .left{
+    animation:slideLeft .9s ease;
+}
+
+.hero .image,
+.hero .right,
+.hero img{
+    animation:slideRight .9s ease;
+}
+
+.hero .button .btn{
+    position:relative;
+    overflow:hidden;
+}
+
+.hero .button .btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:60%;
+    height:100%;
+    background:rgba(255,255,255,.4);
+    transform:skewX(-25deg);
+}
+
+.hero .button .btn:hover::before{
+    animation:shine .8s;
+}
+
+.hero img{
+    transition:.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.03);
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+
+.serv-card .card{
+    overflow:hidden;
+    transition:.4s;
+}
+
+.serv-card .card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.serv-card img{
+    transition:.5s;
+}
+
+.serv-card .card:hover img{
+    transform:scale(1.08);
+}
+
+.serv-card .btn:hover{
+    transform:translateY(-3px);
+}
+
+
+
+/* ===========================
+   KEYFRAMES
+=========================== */
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes shine{
+
+    from{
+
+        left:-120%;
+
+    }
+
+    to{
+
+        left:150%;
+
+    }
+
+}
+/* ===========================
+   TEAM SECTION
+=========================== */
+
+.team .card{
+    overflow: hidden;
+    transition: .4s ease;
+}
+
+.team .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.team .card img{
+    transition: .5s;
+}
+
+.team .card:hover img{
+    transform: scale(1.08);
+}
+
+.team .rate svg{
+    transition: .3s;
+}
+
+.team .card:hover .rate svg{
+    transform: scale(1.2);
+}
+
+.team .social i,
+.team .icons i{
+    transition: .3s;
+    cursor: pointer;
+}
+
+.team .social i:hover,
+.team .icons i:hover{
+    color: var(--main-color);
+    transform: translateY(-5px);
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+
+.about-img .img img{
+    transition: .6s ease;
+}
+
+.about-img:hover .img > img:first-child{
+    transform: scale(1.05);
+}
+
+.about-img .small{
+    transition: .5s;
+}
+
+.about-img:hover .small{
+    transform: translate(10px,-10px);
+}
+
+.about .button .btn{
+    position: relative;
+    overflow: hidden;
+}
+
+.about .button .btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: rgba(255,255,255,.35);
+    transform: skewX(-25deg);
+}
+
+.about .button .btn:hover::before{
+    animation: shine .8s;
+}
+
+/* ===========================
+   PRICES SECTION
+=========================== */
+
+.prices .row > div{
+    display: flex;
+}
+
+.prices .card{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: .4s;
+}
+
+.prices .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0,0,0,.12);
+}
+
+.prices .card ul{
+    flex: 1;
+}
+
+.prices .card button{
+    margin-top: auto;
+}
+
+.prices .container span{
+    transition: .35s;
+}
+
+.prices .card:hover span{
+    transform: scale(1.05);
+}
+
+.prices .container ul li{
+    transition: .3s;
+}
+
+.prices .container ul li:hover{
+    color: var(--main-color);
+    transform: translateX(8px);
+}
+
+.prices .container button:hover{
+    transform: scale(1.05);
+}
+
+/* Monthly / Yearly */
+.prices .content .time span{
+    transition: .3s;
+}
+
+.prices .content .time span:hover{
+    transform: translateY(-2px);
+}
+/* ===========================
+   FEEDBACK SECTION
+=========================== */
+
+.feedback .card{
+    transition: .4s ease;
+    overflow: hidden;
+}
+
+.feedback .card:hover{
+    transform: translateY(-8px);
+    box-shadow: 15px -15px 0px var(--main-color);
+}
+
+.feedback .card .image{
+    transition: .5s;
+}
+
+.feedback .card:hover .image{
+    transform: rotate(8deg) scale(1.08);
+}
+
+.feedback .arrow{
+    transition: .3s;
+}
+
+.feedback .arrow:hover{
+    transform: scale(1.15);
+}
+
+/* ===========================
+   BLOG SECTION
+=========================== */
+
+.blog .card{
+    overflow: hidden;
+    transition: .4s;
+}
+
+.blog .card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.blog .img-box{
+    overflow: hidden;
+}
+
+.blog .img-box img{
+    transition: .6s;
+}
+
+.blog .card:hover .img-box img{
+    transform: scale(1.1);
+}
+
+.blog .button{
+    transition: .35s;
+}
+
+.blog .button:hover{
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact .find-us .call-us{
+    transition: .35s;
+}
+
+.contact .find-us .call-us:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.contact .find-us .call-us .icon{
+    transition: .35s;
+}
+
+.contact .find-us .call-us:hover .icon{
+    transform: rotate(360deg);
+}
+
+.contact .info input,
+.contact .info textarea{
+    transition: .3s;
+}
+
+.contact .info input:hover,
+.contact .info textarea:hover{
+    border-color: var(--main-color);
+}
+
+.contact .info .button{
+    transition: .35s;
+}
+
+.contact .info .button:hover{
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer ul li{
+    transition: .3s;
+}
+
+footer ul li:hover{
+    color: var(--main-color);
+    padding-left: 10px;
+}
+
+footer .four input{
+    transition: .3s;
+}
+
+footer .four input:focus{
+    border-color: var(--main-color);
+    box-shadow: 0 0 12px rgba(54,184,100,.3);
+}
+
+footer .four .button{
+    transition: .35s;
+}
+
+footer .four .button:hover{
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   FADE IN ANIMATION
+=========================== */
+
+.hero,
+.serv-card,
+.team,
+.about,
+.prices,
+.feedback,
+.blog,
+.contact,
+footer{
+    animation: fadeUp .9s ease both;
+}
+
+/* ===========================
+   KEYFRAMES
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
